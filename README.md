@@ -15,6 +15,8 @@ Control your Windows volume with hand gestures — no mouse, no keyboard. Real-t
 - **Live visual feedback** — custom Gaussian-shaded volume bar, FPS counter, and on-screen status (`CALIBRATING...` / `READY` / `LOCKED`)
 - **One-key reset** — press `R` to unlock and recalibrate at any time
 
+![Demo](demo_video.gif)
+
 ## 🧠 How it works
 
 1. Each frame is passed through MediaPipe's hand landmark detector via a custom `HandTrackingModule`.
